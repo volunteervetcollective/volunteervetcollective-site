@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thank you | Volunteer Vet Collective</title>
+<meta name="description" content="The companies that have donated to Volunteer Vet Collective fundraisers, what they gave and which cause it went to.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F4F7F5; --surface:#FFFFFF; --ink:#13221E; --muted:#4D5E58; --line:#D6E0DB;
+  --brand:#0F4C45; --hero-bg:#0F4C45; --hero-ink:#F2F6F3; --hero-muted:#BFD3CC;
+  --accent:#E8893A; --on-accent:#13221E;
+  --display:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --wrap:1120px;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0E1715; --surface:#15211E; --ink:#E5EDE9; --muted:#9FB2AB; --line:#27362F;
+  --brand:#6CC0B2; --hero-bg:#0F2E2A; --hero-ink:#EEF4F1; --hero-muted:#A9C4BB;
+  --accent:#F0A15E; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.1;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font:500 13px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+
+.top{position:sticky;top:0;z-index:5;background:var(--hero-bg);color:var(--hero-ink)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding-block:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font:700 18px/1 var(--display)}
+.brand svg{width:30px;height:34px;flex:none}
+.nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;align-items:center}
+.nav a{color:var(--hero-ink);text-decoration:none;font-weight:500;font-size:15px;padding:8px 2px}
+.nav a:hover,.nav a[aria-current]{text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 18px;border-radius:999px;background:var(--accent);color:var(--on-accent);font:700 15px/1 var(--display);text-decoration:none}
+
+.intro{background:var(--hero-bg);color:var(--hero-ink)}
+.intro .wrap{padding-block:56px 60px;display:grid;gap:14px;max-width:820px}
+.intro .eyebrow{color:var(--hero-muted)}
+.intro h1{font-size:clamp(36px,5.4vw,64px);letter-spacing:-.02em}
+.intro p{color:var(--hero-muted);max-width:38em}
+
+.donors{padding-block:56px 72px}
+.donor-list{list-style:none;margin:0 auto;padding:0;display:grid;gap:20px;max-width:820px}
+.donor{display:grid;grid-template-columns:220px minmax(0,1fr);border:1.5px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.logo{display:grid;place-items:center;padding:24px;background:#fff;border-right:1.5px dashed var(--line)}
+.logo img{max-width:100%;height:auto;display:block}
+.logo img.wide{width:180px}
+.logo img.mark{width:130px}
+.details{display:grid;gap:14px;padding:22px 24px}
+.details h2{font-size:26px}
+.details .eyebrow{color:var(--brand)}
+.details dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;margin:0}
+.details dt{font:500 13px/1.6 var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.details dd{margin:0}
+.details dd small{display:block;color:var(--muted);font-size:14px}
+.status{display:inline-block;padding:2px 10px;border-radius:999px;font:600 12px/1.6 var(--mono);letter-spacing:.04em;text-transform:uppercase;border:1.5px solid var(--line);color:var(--muted)}
+.status.done{background:var(--brand);border-color:var(--brand);color:var(--bg)}
+.ask{max-width:820px;margin:32px auto 0;padding:22px 24px;border:2px solid var(--accent);border-radius:14px;background:var(--surface);display:grid;gap:8px}
+.ask h3{font-size:20px}
+.ask p{color:var(--muted)}
+@media (max-width: 640px){
+  .donor{grid-template-columns:minmax(0,1fr)}
+  .logo{border-right:0;border-bottom:1.5px dashed var(--line)}
+  .details dl{grid-template-columns:minmax(0,1fr);gap:2px 0}
+  .details dd{margin-bottom:8px}
+  .nav{margin-left:0;width:100%}
+}
+
+footer{background:var(--hero-bg);color:var(--hero-muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;padding-block:40px;font-size:15px}
+footer strong{color:var(--hero-ink);font-family:var(--display)}
+footer a{color:var(--hero-ink)}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="paw" viewBox="290 250 500 560">
+      <ellipse cx="360" cy="440" rx="64" ry="84" transform="rotate(-24 360 440)" fill="currentColor"></ellipse>
+      <ellipse cx="472" cy="345" rx="64" ry="86" transform="rotate(-8 472 345)" fill="currentColor"></ellipse>
+      <ellipse cx="608" cy="345" rx="64" ry="86" transform="rotate(8 608 345)" fill="currentColor"></ellipse>
+      <ellipse cx="720" cy="440" rx="64" ry="84" transform="rotate(24 720 440)" fill="currentColor"></ellipse>
+      <path d="M540 520 C 640 520 735 600 735 690 C 735 770 670 805 600 790 C 570 783 555 776 540 776 C 525 776 510 783 480 790 C 410 805 345 770 345 690 C 345 600 440 520 540 520 Z" fill="currentColor"></path>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="290 250 500 560" aria-hidden="true"><use href="#paw" x="290" y="250" width="500" height="560"></use><rect x="514" y="578" width="52" height="170" rx="10" fill="var(--hero-bg)"></rect><rect x="455" y="637" width="170" height="52" rx="10" fill="var(--hero-bg)"></rect></svg>
+      Volunteer Vet Collective
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#story">The story</a>
+      <a href="index.html#k9">Open fundraiser</a>
+      <a href="index.html#receipts">Receipts</a>
+      <a href="thanks.html" aria-current="page">Thank you</a>
+      <a href="index.html#about">About</a>
+      <a class="btn" href="index.html#fundraisers">Give</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="intro" aria-labelledby="thanks-title">
+    <div class="wrap">
+      <p class="eyebrow">Our supporters</p>
+      <h1 id="thanks-title">Thank you</h1>
+      <p>These companies have donated to our fundraisers. Here is what each one gave and which organisation it went to.</p>
+    </div>
+  </section>
+
+  <section class="donors" aria-label="Company donations">
+    <div class="wrap">
+      <ul class="donor-list">
+        <!-- To add a donor: copy one <li class="donor"> block, put the logo in img/thanks/, and fill in the details. -->
+        <li class="donor">
+          <div class="logo"><img class="mark" src="img/thanks/vortex.png" alt="Vortex Optics" width="356" height="236"></div>
+          <div class="details">
+            <p class="eyebrow">December 2026</p>
+            <h2>Vortex Optics</h2>
+            <dl>
+              <dt>Donated</dt>
+              <dd>Dog gear worth about $690: 10 collars, 5 padded leashes, 10 treat toys, 5 bandanas, 5 frisbees and 5 decals</dd>
+              <dt>Cause</dt>
+              <dd><a href="index.html#k9">K9 Responder Foundation</a>, for the dogs in training as service dogs for veterans and first responders, including Bravo and Bumper</dd>
+              <dt>Status</dt>
+              <dd><span class="status">On its way</span></dd>
+            </dl>
+          </div>
+        </li>
+        <li class="donor">
+          <div class="logo"><img class="wide" src="img/thanks/royal-canin.png" alt="Royal Canin, a division of Mars Petcare" width="378" height="73"></div>
+          <div class="details">
+            <p class="eyebrow">November 2026 · Ukraine</p>
+            <h2>Royal Canin Ukraine</h2>
+            <dl>
+              <dt>Donated</dt>
+              <dd>480 kg of pet food</dd>
+              <dt>Cause</dt>
+              <dd><a href="index.html#receipts">Global Animal Rescue and Response</a>, for animals near Ukraine's front line. Arranged with GARR and delivered to the area.</dd>
+              <dt>Status</dt>
+              <dd><span class="status done">Delivered</span></dd>
+            </dl>
+          </div>
+        </li>
+      </ul>
+
+      <div class="ask">
+        <h3>Want your company here?</h3>
+        <p>We take cash and in-kind donations for the organisation we're raising money for. Every donor is thanked on our social media and listed on this page. Email <a href="mailto:help@volunteervetcollective.org">help@volunteervetcollective.org</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div style="display:grid;gap:6px"><strong>Volunteer Vet Collective</strong><span>volunteervetcollective.org</span></div>
+    <div style="display:grid;gap:6px"><span>Instagram: <a href="https://www.instagram.com/volunteervetcollective/" target="_blank" rel="noopener">@volunteervetcollective</a></span><span>TikTok: <a href="https://www.tiktok.com/@volunteervetcollective" target="_blank" rel="noopener">@volunteervetcollective</a></span><span>Email: <a href="mailto:help@volunteervetcollective.org">help@volunteervetcollective.org</a></span></div>
+  </div>
+</footer>
+</body>
+</html>
