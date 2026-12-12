@@ -285,7 +285,7 @@ footer a{color:var(--hero-ink)}
         <p class="eyebrow">Open fundraiser</p>
         <h2 id="k9-title">K9 Responder Foundation</h2>
         <p>They take the dogs other places can't: medical cases, long-stay shelter dogs and dogs rescued from fighting rings. Each dog is treated, then trained, either for a new home or as a psychiatric service dog for someone who needs one.</p>
-        <p>I'm visiting them on December 5 to film the work, so you can see exactly where your money goes.</p>
+        <p>I'm visiting them soon to film the work, so you can see exactly where your money goes.</p>
       </div>
     </div>
   </section>
@@ -360,7 +360,7 @@ footer a{color:var(--hero-ink)}
       <div class="section-head">
         <p class="eyebrow" style="color:var(--brand)">K9 Responder Foundation</p>
         <h2 id="fund-title">The dares</h2>
-        <p>These dares are on hold. GoFundMe doesn't allow dares linked to donations, so I can't offer them while donations go through GoFundMe. Once the charity moves to its own donation platform, they'll be back, and I'll post an update here and on Instagram and TikTok.</p>
+        <p>The dares are back. Every time the total hits a milestone, I take on a dare and film it for Instagram and TikTok. The total counts everything raised for Bumper and Bravo, after fees.</p>
       </div>
       <div class="give-row">
         <div class="fund-grid" id="fund-grid"></div>
@@ -445,7 +445,7 @@ footer a{color:var(--hero-ink)}
           <li><span><strong>Raise and send.</strong> Donations are forwarded to the organisation and the receipt is posted here.</span></li>
         </ol>
         <p class="press">As featured in HuffPost, OK!, The Blast and Distractify</p>
-        <p class="fineprint">Volunteer Vet Collective is being set up as a California nonprofit. Until it is approved, donations go through GoFundMe and are not tax-deductible.</p>
+        <p class="fineprint">Volunteer Vet Collective is a California nonprofit. Donations go through Givebutter. Our IRS tax-exempt status is still being processed, so we can't yet confirm donations are tax-deductible.</p>
       </div>
     </div>
   </section>
@@ -484,7 +484,7 @@ footer a{color:var(--hero-ink)}
 /* ===== EDIT HERE =====
    Each fundraiser has its own total and donate link.
    raised: amount donated after transaction fees (USD). Set to null to hide the tally.
-   donateUrl: GoFundMe for now; swap for the Givebutter campaign link once the charity is approved.
+   donateUrl: the Givebutter campaign link.
    photos: paste an image URL to replace a placeholder. */
 const SITE = {
   updated: "3 December 2026",
@@ -494,10 +494,10 @@ const SITE = {
       id: "k9-responder",
       org: "K9 Responder Foundation",
       title: "Save Bumper. Train Bravo for a veteran.",
-      blurb: "Paying Bumper's emergency vet bill, then service-dog training for a veteran or first responder's new companion.",
+      blurb: "Paying Bumper's emergency vet bill and training Bravo as a service dog for a veteran or first responder, at the same time.",
       raised: 1317.93,
-      goal: 10000,
-      daresOnHold: true,
+      goal: 14500,
+      daresOnHold: false,
       dares: [
         [2500, "Run an agility course"],
         [5000, "Dog-treat taste test"],
@@ -506,8 +506,8 @@ const SITE = {
         [12500, "Creepy-crawly challenge"],
         [15000, "Trapeze class"]
       ],
-      donateUrl: "https://www.gofundme.com/f/world-vet-volunteer-series",
-      platform: "GoFundMe"
+      donateUrl: "https://givebutter.com/c/fund-training-for-15-rescue-service-dogs-p8fvsb",
+      platform: "Givebutter"
     }
   ],
   receipts: {
