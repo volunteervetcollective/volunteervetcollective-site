@@ -187,6 +187,7 @@ dialog .photo{aspect-ratio:3/4}
 .figs-list dt{font:500 11px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .figs-list dd{margin:0;font:700 20px/1.1 var(--display);font-variant-numeric:tabular-nums}
 .sub{display:grid;gap:8px}
+.past-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
 .sub h4{margin:0;font:500 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
 .tx{list-style:none;margin:0;padding:0;display:grid;gap:4px;font:400 15px/1.5 var(--mono);font-variant-numeric:tabular-nums}
 .tx li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-block:4px}
@@ -380,7 +381,7 @@ footer a{color:var(--hero-ink)}
       <div class="section-head">
         <p class="eyebrow" style="color:var(--brand)">Past fundraisers</p>
         <h2 id="receipts-title">Where the money went</h2>
-        <p>Every fundraiser, what it raised after transaction fees, every transfer sent, and what the money paid for.</p>
+        <p>Every fundraiser, what it raised after transaction fees, every transfer sent, and what the money paid for. Want to keep helping a past organisation? Each one has a link to donate to them directly.</p>
       </div>
       <div class="past-grid">
         <article class="past">
@@ -404,7 +405,10 @@ footer a{color:var(--hero-ink)}
           <div class="sub"><h4>Dares</h4>
             <ul class="dares"><li class="done"><span>$1,000</span>Ate Da Bomb hot sauce</li><li class="done"><span>$2,500</span>Indoor skydiving</li><li class="done"><span>$5,000</span>Slept over with the goats</li></ul>
           </div>
-          <button class="linkbtn" type="button" data-receipt="happy-herd">View receipts</button>
+          <div class="past-actions">
+            <a class="btn ghost" href="https://www.happyherd.org/donate/" target="_blank" rel="noopener">Donate to Happy Herd directly</a>
+            <button class="linkbtn" type="button" data-receipt="happy-herd">View receipts</button>
+          </div>
         </article>
         <article class="past">
           <header><p class="eyebrow">October to November 2026 · Ukraine</p><h3>Global Animal Rescue and Response</h3></header>
@@ -425,7 +429,10 @@ footer a{color:var(--hero-ink)}
             <p class="fineprint">Paid in hryvnia and converted at the day's rate.</p></div>
           <div class="sub"><h4>The Royal Canin donation</h4><p>Royal Canin Ukraine has delivered 480 kg of pet food to the area in total, arranged with GARR. <a href="https://www.instagram.com/p/DgImAJBiE7V/" target="_blank" rel="noopener">See the delivery on Instagram</a>. <a href="thanks.html">See all our company donors</a>.</p></div>
           <div class="sub"><h4>Why my trip is postponed</h4><p>I was due to join GARR in Ukraine as a trauma vet. My 14-year-old beagle Lola has been diagnosed with cancer, and I need to be home with her. The trip is postponed, not cancelled, and everything raised has gone to GARR.</p></div>
-          <button class="linkbtn" type="button" data-receipt="garr">View receipts</button>
+          <div class="past-actions">
+            <a class="btn ghost" href="https://www.globalanimalrescueandresponse.org/donate/" target="_blank" rel="noopener">Donate to GARR directly</a>
+            <button class="linkbtn" type="button" data-receipt="garr">View receipts</button>
+          </div>
         </article>
       </div>
     </div>
