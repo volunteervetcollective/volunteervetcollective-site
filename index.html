@@ -269,7 +269,7 @@ footer a{color:var(--hero-ink)}
       <a href="thanks.html">Thank you</a>
       <a href="apply.html">Apply</a>
       <a href="#about">About</a>
-      <a class="btn" id="nav-donate" href="#fundraisers">Give</a>
+      <a class="btn" id="nav-donate" href="#fundraisers" target="_blank" rel="noopener">Give</a>
     </nav>
   </div>
 </header>
@@ -472,16 +472,16 @@ const SITE = {
       goal: 10000,
       daresOnHold: false,
       dares: [
-        [1000, "Learn to bay like a beagle and do it in public"],
-        [2000, "Wear beagle ears and a tail in public for a full day"],
-        [3000, "Wear a temporary tattoo that donors vote on, for a week"],
-        [4000, "Eat a full meal from a dog bowl"],
-        [5000, "Ice bath"],
-        [6000, "Paint my foster beagle with my non-dominant hand"],
-        [7000, "Wrap Christmas presents for strangers, dressed as Santa's elf"],
-        [8000, "Karaoke in a public bar. The largest donor so far picks the song"],
-        [9000, "Blind taste test of the strangest foods you suggest"],
-        [10000, "Let my friends haze me"]
+        [1000, "Pie in the face from the biggest donor so far"],
+        [2000, "Get hypnotised on camera, with donors suggesting what I'm made to do"],
+        [3000, "Busk on the Santa Monica Pier until I've raised $100 for the beagles"],
+        [4000, "Ocean plunge in a Santa suit"],
+        [5000, "Mystery dare, chosen by Beagle Freedom Project"],
+        [6000, "Do a stand-up comedy set at an open mic"],
+        [7000, "Stunt class: high falls and fight choreography"],
+        [8000, "Shark cage dive"],
+        [9000, "Trapeze class"],
+        [10000, "Take a lie detector test with your questions"]
       ],
       donateUrl: "https://givebutter.com/beagle-freedom-project-rescue",
       platform: "Givebutter"
@@ -533,6 +533,7 @@ heroBar.setAttribute("aria-valuemax", f.goal);
 heroBar.setAttribute("aria-valuenow", f.raised ?? 0);
 requestAnimationFrame(() => requestAnimationFrame(() => { heroBar.firstElementChild.style.width = pct + "%"; }));
 const heroBtn = document.getElementById("hero-donate");
+document.getElementById("nav-donate").href = f.donateUrl;
 if (f.donateUrl) { heroBtn.href = f.donateUrl; } else { heroBtn.removeAttribute("href"); heroBtn.removeAttribute("target"); heroBtn.classList.add("soon"); heroBtn.setAttribute("aria-disabled", "true"); heroBtn.textContent = "Donations open soon"; }
 
 document.getElementById("fund-grid").innerHTML = SITE.fundraisers.map(x => {
