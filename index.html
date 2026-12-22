@@ -215,6 +215,11 @@ dialog .photo{aspect-ratio:3/4}
 .dares li.done::after{content:"Done";font:600 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--brand);grid-column:2}
 #receipt-photo{display:grid;gap:10px;max-height:70vh;overflow:auto}
 @media (max-width: 420px){.figs-list{grid-template-columns:minmax(0,1fr)}}
+.watch{display:flex;align-items:center;gap:20px;padding:24px;border-radius:14px;background:var(--hero-bg);color:var(--hero-ink);text-decoration:none}
+.watch .play{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--accent);color:var(--on-accent)}
+.watch .txt{display:grid;gap:6px}
+.watch .outlet{font:500 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--hero-muted)}
+.watch .headline{font:700 clamp(19px,2.6vw,26px)/1.2 var(--display)}
 .press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
 .press-list a{display:grid;gap:6px;height:100%;padding:16px 18px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
 .press-list a:hover{border-color:var(--brand)}
@@ -424,6 +429,7 @@ footer a{color:var(--hero-ink)}
   <section id="press" aria-labelledby="press-title">
     <div class="wrap" style="padding-block:56px;display:grid;gap:20px">
       <div class="section-head"><p class="eyebrow" style="color:var(--brand)">In the media</p><h2 id="press-title">Press</h2></div>
+      <a class="watch" href="https://www.tmz.com/watch/josie-canseco-charlie-forde-talk-being-against-animal-testing-12-21-2026/" target="_blank" rel="noopener"><span class="play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span><span class="txt"><span class="outlet">Watch the interview on TMZ</span><span class="headline">Josie Canseco and Charlie Forde Talk Rescuing Beagles</span></span></a>
       <ul class="press-list">
         <li><a href="https://www.tmz.com/2026/12/21/josie-conseco-charlie-forde-corey-feldman-help-rescue-beagles/" target="_blank" rel="noopener"><span class="outlet">TMZ</span><span class="headline">Charlie Forde, Josie Canseco and Corey Feldman Help Rescue Beagles From Testing Lab</span></a></li>
         <li><a href="https://pagesix.com/2026/12/21/celebrity-news/stars-rally-around-rescued-lab-beagles-in-la-and-one-celeb-even-takes-a-pup-home/" target="_blank" rel="noopener"><span class="outlet">Page Six</span><span class="headline">Stars rally around rescued lab beagles in LA — and one celeb even takes a pup home</span></a></li>
